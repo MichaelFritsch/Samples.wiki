@@ -1,6 +1,8 @@
 # GIT Actions   
 
-git clone <account><source_repo.git> <target_repo.git>   
+# get the repo   
+git clone ssh://git@github.com/MichaelFritsch/Samples   
+
 git config user.name "name"   
 git config user.email "email"   
 git Status   
